@@ -1,0 +1,35 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Соня, это тебе ♡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101832;color:#fff6e3;text-align:center;font:17px/1.5 Georgia,serif}main{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#51496955,transparent 58%),linear-gradient(#0b132c,#253459 60%,#91667a);display:grid;place-items:center;padding:32px 14px}article{position:relative;width:min(100%,550px)}small,time{font:600 11px Arial;letter-spacing:3px;text-transform:uppercase;color:#ffdbaf}svg{display:block;width:min(100%,50vh);margin:auto;overflow:visible}h1{font:italic clamp(60px,10vh,95px)/1 Georgia;margin:0 0 14px}p{margin:0 auto 22px;font-size:clamp(18px,2.6vh,23px);text-wrap:balance}time{display:block;letter-spacing:1.6px;font-size:13px}button{cursor:pointer;border:0;border-radius:40px;padding:17px 34px;font:bold 16px Arial;color:#392439;background:linear-gradient(110deg,#ffe8c9,#ffb5ad);box-shadow:0 6px 38px #ffb58e35;margin:27px auto 0;transition:.3s}button:hover{transform:translateY(-3px)}i{position:absolute;pointer-events:none;animation:snow linear infinite;color:#fff9ea} @keyframes snow{from{transform:translateY(-5vh)}to{transform:translate(30px,110vh)}}#heart{transform-origin:200px 88px;animation:pulse 2s infinite}@keyframes pulse{50%{transform:scale(1.17)}}@media(prefers-reduced-motion:reduce){i,#heart{animation:none}}
+</style><main><div id="sky" style="position:absolute;inset:0"></div><article>
+<small>✦　 Для Сони　 ✦</small>
+<svg viewBox="0 0 400 275" aria-label="Два котика в шарфах под луной" role="img">
+<defs>
+<radialGradient id="halo"><stop stop-color="#ffcf8e" stop-opacity=".65"/><stop offset="1" stop-color="#ffbe8b" stop-opacity="0"/></radialGradient>
+<linearGradient id="moon" x2="0" y2="1"><stop stop-color="#fff5ce"/><stop offset="1" stop-color="#ffaf84"/></linearGradient>
+<path id="star" d="M0 -10 Q1 -1 7 0 Q1 1 0 10 Q-1 1 -7 0 Q-1 -1 0 -10" fill="#ffe7af"/>
+<g id="cat">
+<path d="M-26 0C-47 -8 -36 -53 -23 -68Q-48 -80 -36 -124L-15 -109Q0 -113 15 -109L36 -124Q48 -80 23 -68C36 -53 47 -8 26 0Z"/>
+<path d="M-27 -66Q-5 -58 27 -66M-22 -60L-34 -30" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round"/>
+<path d="M-31 -43L-25 -41M-34 -36L-28 -34" stroke="#fff3d3" stroke-width="3"/>
+</g>
+</defs>
+<circle cx="200" cy="129" r="175" fill="url(#halo)"/><circle cx="200" cy="129" r="99" fill="url(#moon)"/>
+<use href="#star" x="75" y="93"/><use href="#star" x="310" y="49"/><use href="#star" x="345" y="135"/><use href="#star" x="122" y="29"/>
+<path fill="#202b48" d="M12 219L46 186V157L69 137L92 157V182L130 152L162 186H237L277 148L307 174V145L328 120L349 145V185L389 219Z"/>
+<path stroke="#ffce8d" stroke-width="7" stroke-dasharray="6 8" d="M59 163h23M59 179h23M316 152h25M316 167h25M110 186h22M264 183h30"/>
+<path fill="#dbe3f8" d="M0 219Q200 193 400 219Q200 261 0 219"/>
+<use href="#cat" transform="translate(162 218) rotate(5)" fill="#14192e" color="#cf4256"/>
+<use href="#cat" transform="translate(234 218) scale(-.89 .89) rotate(5)" fill="#fff4de" color="#cb4055"/>
+<g fill="none" stroke-width="14" stroke-linecap="round"><path stroke="#14192e" d="M150 211C138 245 194 220 200 249"/><path stroke="#fff4de" d="M248 211C261 245 206 220 200 249"/></g>
+<path id="heart" fill="#da435a" d="M200 98C164 75 196 68 200 81C204 68 236 75 200 98"/>
+</svg>
+<section aria-live="polite"><h1>Соня,</h1><p>хочу провести этот вечер с тобой.<br>Пойдёшь со мной на свидание?</p>
+<time datetime="2026-12-26T19:00:00+03:00">Суббота · 26 декабря · 19:00</time>
+<button>Да, с удовольствием ♡</button></section></article></main>
+<script>
+const sky=document.querySelector('#sky'),b=document.querySelector('button'),r=Math.random;
+for(let n=0;n<100;n++){let s=document.createElement('i');s.textContent=n%10?'•':'✧';s.style.cssText='left:'+r()*98+'%;top:'+(matchMedia('(prefers-reduced-motion: reduce)').matches?r()*100:0)+'%;opacity:'+(.15+r()*.65)+';font-size:'+(6+r()*12)+'px;animation-duration:'+(10+r()*22)+'s;animation-delay:-'+r()*32+'s';sky.append(s)}
+b.onclick=()=>{document.querySelector('h1').textContent='Ура!';document.querySelector('p').innerHTML='Уже жду нашей встречи ♡<br>Напиши мне, что ты согласна.';b.hidden=true;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)for(let j=0;j<32;j++){let e=document.createElement('span');e.textContent='♥';e.style.cssText='position:absolute;bottom:0;left:'+r()*100+'%;color:#ffadae;font-size:'+(10+r()*22)+'px';sky.append(e);e.animate([{transform:'translateY(40px)'},{transform:'translateY(-95vh)',opacity:0}],{duration:2200+r()*2000,fill:'both'}).onfinish=()=>e.remove()}}
+</script></html>
